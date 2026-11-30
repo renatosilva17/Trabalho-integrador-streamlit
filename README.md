@@ -52,7 +52,7 @@
 ## 📸 Telas do Sistema
 
 | Link Landing Page |
-|https://renatosilva17.github.io/Landing-Page---ft-Drigo/ |
+| [📄 Acessar](https://renatosilva17.github.io/Landing-Page---ft-Drigo/) |
 
 
 
