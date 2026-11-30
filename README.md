@@ -33,7 +33,7 @@
 | :--- | :---: | :---: |
 | **Wireframe** | Lucas, Gabriela e Renato | [📄 Acessar](https://docs.google.com/document/d/1H_MTNMHQHBBLK6QKKs574K75FUKD3vdNpQEM8Fk1u20/edit?tab=t.30jailh1jvpa) |
 | **Landing Page Figma** | Lucas e Renato | [🎨 Figma](https://www.figma.com/design/XKJdLFi3GkEKJ77srnfgnk/Dragon-Hot?timeline=keyframe&node-id=0-1&p=f&t=Ds1GF8LLQVDpLswM-0) | 
-| **Landing Page** | Lucas e Renato  | Landing Page | [📄 Acessar](https://renatosilva17.github.io/Landing-Page---ft-Drigo/) |
+| **Landing Page** | Lucas e Renato | [📄 Acessar](https://renatosilva17.github.io/Landing-Page---ft-Drigo/) |
 | **Requisitos Funcionais** | Gabriela e Renato | [📄 Acessar](https://docs.google.com/document/d/1jfzipSZ4cObNCC-chNFojDm3bddYiR9R1Cq9d_xu_BM/edit?tab=t.0) |
 | **Requisitos Não Funcionais** | Gabriela e Renato | [📄 Acessar](https://docs.google.com/document/d/14P544X3pLRtalhM8U4i4vIZstDsDt-k7/edit) |
 | **Requisitos e Regras de Negócio** | Gabriela | [📄 Acessar](https://docs.google.com/document/d/1HHGWG_VOe3tcnupIIlNchhPKaRdFLCrpQ4V8ZPqVcmU/edit?tab=t.0#heading=h.jiv21hifzhdq) |
