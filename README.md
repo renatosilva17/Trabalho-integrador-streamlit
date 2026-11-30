@@ -51,8 +51,10 @@
 
 ## 📸 Telas do Sistema
 
-| Landing Page |
+| Link Landing Page |
 |https://renatosilva17.github.io/Landing-Page---ft-Drigo/ |
+
+
 
 | Tela de Login | Dashboard Gerencial | Fila da Cozinha |
 | :---: | :---: | :---: |
