@@ -49,7 +49,7 @@
 | **Requisitos Não Funcionais** | Gabriela e Renato | [📄 Acessar](https://docs.google.com/document/d/14P544X3pLRtalhM8U4i4vIZstDsDt-k7/edit) |
 | **Requisitos e Regras de Negócio** | Gabriela | [📄 Acessar](https://docs.google.com/document/d/1HHGWG_VOe3tcnupIIlNchhPKaRdFLCrpQ4V8ZPqVcmU/edit?tab=t.0#heading=h.jiv21hifzhdq) |
 | **Requisitos de Infraestrutura** | Renato | [📄 Acessar](https://docs.google.com/document/d/1cimw1cw9G9grL96yfbMWcyu3i-yX7kPy/edit) |
-| **Relatório de Infraestrutura** | Gabriela | [📄 Acessar](https://docs.google.com/document/d/1bJiYkNfB6DhMdBNlRS6NyHgeYZonyTEr/edit?usp=drive_link&ouid=104791369060418961527&rtpof=true&sd=true) |
+| **Relatório de Infraestrutura** | Gabriela | [📄 Acessar](https://drive.google.com/file/d/1xeYAHv1Je7V1lyDK5DEIOJz1pHPkbk9F/view?usp=drive_link) |
 
 ## 🚀 Funcionalidades do Sistema
 
