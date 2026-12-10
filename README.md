@@ -17,6 +17,16 @@
   <img src="https://img.shields.io/badge/Status-Em%20Desenvolvimento-yellow?style=for-the-badge" alt="Status">
 </p>
 
+<div align="center">
+  <br>
+  <h3>🎬 Apresentação Oficial do Projeto</h3>
+  <p>Confira a demonstração completa do sistema <strong>Dragon-Hot</strong> em funcionamento:</p>
+  <a href="COLE_AQUI_O_LINK_DO_SEU_YOUTUBE" target="_blank">
+    <img src="https://img.shields.io/badge/▶️_ASSISTIR_APRESENTAÇÃO_NO_YOUTUBE-D90429?style=for-the-badge&logo=youtube&logoColor=white" height="45" alt="Assistir Apresentação no YouTube"/>
+  </a>
+  <br><br>
+</div>
+
 ---
 
 ## 📋 Documentação do Projeto
@@ -42,12 +52,12 @@
 
 ## 🚀 Funcionalidades do Sistema
 
-* **👨‍💼 Painel do Gerente:**
-  * Dashboard com métricas de faturamento, pedidos e ticket médio.
-  * Gestão de cardápio, taxas de entrega por bairro e controle de colaboradores.
-* **🔥 Painel da Chapa (Cozinha):**
-  * Fila de pedidos em tempo real (*Recebidos*, *Em Preparo*, *Pronto/Entrega*).
-  * Controle de estoque de insumos e estorno automático em caso de cancelamento.
+- **👨‍💼 Painel do Gerente:**
+  - Dashboard com métricas de faturamento, pedidos e ticket médio.
+  - Gestão de cardápio, taxas de entrega por bairro e controle de colaboradores.
+- **🔥 Painel da Chapa (Cozinha):**
+  - Fila de pedidos em tempo real (*Recebidos*, *Em Preparo*, *Pronto/Entrega*).
+  - Controle de estoque de insumos e estorno automático em caso de cancelamento.
  
 
 ## 📸 Telas do Sistema
