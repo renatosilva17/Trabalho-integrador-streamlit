@@ -23,7 +23,7 @@
   <p>Confira a demonstração completa do sistema <strong>Dragon-Hot</strong> em funcionamento:</p>
   <img src="imagens/dragao_pipoca_3d.png" width="260" alt="Dragão Pipoca com Óculos 3D"><br><br>
   <a href="COLE_AQUI_O_LINK_DO_SEU_YOUTUBE" target="_blank">
-    <img src="https://img.shields.io/badge/▶️_ASSISTIR_APRESENTAÇÃO_NO_YOUTUBE-D90429?style=for-the-badge&logo=youtube&logoColor=white" height="45" alt="Assistir Apresentação no YouTube" alt="">
+    <img src="https://img.shields.io/badge/▶️_ASSISTIR_APRESENTAÇÃO_NO_YOUTUBE-D90429?style=for-the-badge&logo=youtube&logoColor=white" height="45" alt="Assistir Apresentação no YouTube"/>
   </a>
   <br><br>
 </div>
