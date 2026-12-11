@@ -22,7 +22,7 @@
   <h3>🎬 Apresentação Oficial do Projeto</h3>
   <p>Confira a demonstração completa do sistema <strong>Dragon-Hot</strong> em funcionamento:</p>
   <img src="imagens/dragao_pipoca_3d.png" width="260" alt="Dragão Pipoca com Óculos 3D"><br><br>
-  <a href="COLE_AQUI_O_LINK_DO_SEU_YOUTUBE" target="_blank">
+  <a href="https://www.youtube.com/watch?v=3JATxJYtEZM" target="_blank">
     <img src="https://img.shields.io/badge/▶️_ASSISTIR_APRESENTAÇÃO_NO_YOUTUBE-D90429?style=for-the-badge&logo=youtube&logoColor=white" height="45" alt="Assistir Apresentação no YouTube"/>
   </a>
   <br><br>
@@ -52,6 +52,7 @@
 | **Relatório de Infraestrutura** | Gabriela | [📄 Acessar](https://drive.google.com/file/d/1xeYAHv1Je7V1lyDK5DEIOJz1pHPkbk9F/view?usp=drive_link) |
 
 ## 🚀 Funcionalidades do Sistema
+
 
 - **👨‍💼 Painel do Gerente:**
   - Dashboard com métricas de faturamento, pedidos e ticket médio.
