@@ -21,7 +21,7 @@
   <br>
   <h3>🎬 Apresentação Oficial do Projeto</h3>
   <p>Confira a demonstração completa do sistema <strong>Dragon-Hot</strong> em funcionamento:</p>
-  <img src="imagens/dragao_pipoca_3d.png" width="260" alt="Dragão Pipoca com Óculos 3D" alt=""> <br><br>
+  <img src="imagens/dragao pipoca 3d.png" width="260" alt="Dragão Pipoca com Óculos 3D" alt=""> <br><br>
   <a href="https://www.youtube.com/watch?v=3JATxJYtEZM" target="_blank">
     <img src="https://img.shields.io/badge/▶️_ASSISTIR_APRESENTAÇÃO_NO_YOUTUBE-D90429?style=for-the-badge&logo=youtube&logoColor=white" height="45" alt="Assistir Apresentação no YouTube"/>
   </a>
